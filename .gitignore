@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local debug files
+terminal_test.txt
+terminal_check.txt
+git_*.txt
